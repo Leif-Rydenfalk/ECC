@@ -1,5 +1,23 @@
 # Changelog
 
+## [v2026.12.28-leif-ecc-skills] - 2026-12-28
+
+### Added
+
+- 7 CI-validated `ce-net` / Leif autonomous operating skills (`skills/` + `.agents/skills/` mirrors) and `/leif-drive` command (`commands/leif-drive.md`), passing `validate-skills.js` (857 skill dirs) and `validate-skill-host-compat.js --strict-checklist` with `0` findings:
+  - `leifs-ambition-and-drive` — 7-step autonomous operating loop + `/leif-drive` command
+  - `leifs-verbatim-playbook` — distilled standing principles, quality bars, and reflexes from Leif's 91-day verbatim history
+  - `cots-first-cost-hillclimb` — mandatory COTS-first & 3-iteration cost-down engineering workflow with Shenzhen/1688 sourcing & 3 drop-in alternatives
+  - `fast-3d-cad-viewer-blood-threejs` — fast, low-resource Three.js/GLB interactive web viewer & real-time render workflow
+  - `kicad-autoroute` — 1-command KiCad 10 PCB autorouting (`-mt 1`), ERC closure, zone refill, DRC verification, and fab export
+  - `client-comms-and-sales` — verbatim client thread verification, visual packaging (`<25 MB`), and passkey-respecting copy workflow
+  - `version-control-github-mesh-rollback` — mandatory Git, GitHub sync, distributed 4-node mesh replication, semantic versioning, `CHANGELOG.md`, and verified rollback workflow
+
+### Rollback Target
+
+- Previous verified commit on `main`: `88e768f5` (`fix(project-detect): count Symfony as a backend for fullstack projects (#4474)`)
+- Exact rollback command: `git checkout 88e768f5`
+
 ## Unreleased
 
 ### Added
