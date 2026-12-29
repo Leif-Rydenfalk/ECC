@@ -1,5 +1,21 @@
 # Changelog
 
+## [v2026.12.29-supplier-systems-skills] - 2026-12-29
+
+### Added
+
+- 4 CI-validated, 100% host-agnostic CE-Net skills (`skills/` + `.agents/skills/` mirrors), passing `validate-skills.js` (862 skill dirs), `validate-skill-host-compat.js --strict-checklist` (`0` findings on all 4 skills), `validate-no-personal-paths.js`, `check-unicode-safety.js`, and `place-check` (`0` findings):
+  - `local-and-global-parts-sourcing` — local walk-in (Sweden/EU, US, Shenzhen HQB/Ningbo) + global marketplace parts sourcing via `ce-parts-find`, `research-web` (SearXNG), `browser-blood-core` (`ce-open`), `parts.find`, `parts.inventory`, `parts.source`, `parts.catalog`, and `parts.local`
+  - `supplier-network-building` — multi-region durable supplier network & canonical Supplier Profile Schema wiring `parts.find`, `parts.inventory`, `parts.local`, `supplier.brief`, `rfq.pack`, `quote.compare`, `crm.dump`, `crm.people`, `contact.policy`, and `state.store` with strict personal-signature locks
+  - `ce-net-apps-and-systems-master` — complete operational map across all CE-Net apps (`ce://foreman`, `ce://agent-results`, `ce://all-work-status`, `ce://trana`, `ce://ce-bot`, `ce://market`, `ce://mcp`, `ce://git`, `ce://ci`, `ce://ct150-3d`, `ce://ct150-parts`, mobile Foreman UI), discovery, `ce-scale-deploy`, compute/hygiene, `state.store`, comms/mail/diary, hardware CLIs, `CE-SCOPE-20`, and locks
+  - `workflow-to-ecc-skill-factory` — reusable 6-stage "Skills for everything" factory (grounding, host-agnostic authoring, 4-gate CI + `place-check`, 6-surface fleet install, `CHANGELOG.md` + semver tagging, and verified rollback)
+
+### Rollback Target
+
+- Previous verified commit on `main`: `7d91062` (`v2026.12.28-leif-ecc-skills`)
+- Exact rollback command: `git checkout v2026.12.28-leif-ecc-skills`
+
+
 ## [v2026.12.28-leif-ecc-skills] - 2026-12-28
 
 ### Added
