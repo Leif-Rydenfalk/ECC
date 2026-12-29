@@ -1,5 +1,20 @@
 # Changelog
 
+## [v2026.12.29-human-email-skills] - 2026-12-29
+
+### Added & Upgraded
+
+- 3 CI-validated, 100% host-agnostic human-email & client-comms skills (`skills/` + `.agents/skills/` mirrors), passing `validate-skills.js --strict` (866 skill dirs, 0 errors), `validate-skill-host-compat.js --strict-checklist` (`0` findings on all 3 skills), `validate-no-personal-paths.js` (`0` findings), `check-unicode-safety.js` (`6/6` passed), `place-check` (`0` findings), and `slop-check` (`0` findings):
+  - `human-email-craft` (new v1.0.0, 129 lines) -- end-to-end human-grade email drafting & capability-gated verification via `ce://humanizer` (`ce-humanize`, Pure Blood `cell:email.humanizer@1.0.0` + local Verity neural ensemble + `slop-check` + `business.reply-check`), 4-pass protocol (`human_pct >= 90%`, `0` slop, `0` em-dashes, `100%` locked facts), mandatory top-bar `ce://` control buttons (primary `ce://approve`, mobile fallback `https://apps.ce-net.com/approve`), and hard-denied `ExternalSend` passkey locks
+  - `humanizer` (upgraded v2.0.0, 90 lines) -- universal multi-provider & `ce-bot` prose humanization standard (supersedes ChatGPT/Codex-only scope) with least-privilege `email.humanizer:*` capability gates, zero-PII BLAKE3 audit receipts, and Facts/Context/Consequences review
+  - `client-comms-and-sales` (upgraded v1.3.0, 91 lines) -- integrates mandatory `ce://humanizer` / `ce-humanize` + `human-email-craft` pre-stage 4-pass check, mandatory top-bar `ce://` control buttons (primary `ce://approve`), pure `ce://` zero-loopback gate, and 4-host SHA-256 parity
+
+### Rollback Target
+
+- Previous verified commit on `main`: `affe157` (`v2026.12.29-supplier-systems-skills`)
+- Exact rollback command: `git checkout v2026.12.29-supplier-systems-skills`
+
+
 ## [v2026.12.29-supplier-systems-skills] - 2026-12-29
 
 ### Added
